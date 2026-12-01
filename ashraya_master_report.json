@@ -5,10 +5,10 @@
             {
                 "location_kn": "ಆನೇಕಲ್ ಗ್ರಾಮಾಂತರ",
                 "location_en": "Anekal Gramanthara",
-                "SC flats": "346",
-                "GEN flats": "336",
+                "SC flats": "345",
+                "GEN flats": "335",
                 "Min Flats": "64",
-                "Total": "746",
+                "Total": "744",
                 "mla_quota": {
                     "SC": "463",
                     "General": "561",
@@ -2123,10 +2123,10 @@
             {
                 "location_kn": "ಅಗ್ರಹಾರ ಪಾಳ್ಯ",
                 "location_en": "Unknown (ಅಗ್ರಹಾರ ಪಾಳ್ಯ)",
-                "SC flats": "7",
+                "SC flats": "5",
                 "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "7",
+                "Total": "5",
                 "mla_quota": {
                     "SC": "44",
                     "General": "-87",
@@ -2587,10 +2587,10 @@
             {
                 "location_kn": "ಕುಕ್ಕನಹಳ್ಳಿ",
                 "location_en": "Kukkanahalli",
-                "SC flats": "15",
+                "SC flats": "12",
                 "GEN flats": "2",
                 "Min Flats": "0",
-                "Total": "17",
+                "Total": "14",
                 "mla_quota": {
                     "SC": "62",
                     "General": "-39",
@@ -2703,10 +2703,10 @@
             {
                 "location_kn": "ಕುಕ್ಕನಹಳ್ಳಿ",
                 "location_en": "Kukkanahalli",
-                "SC flats": "37",
+                "SC flats": "34",
                 "GEN flats": "1",
                 "Min Flats": "0",
-                "Total": "38",
+                "Total": "35",
                 "mla_quota": {
                     "SC": "81",
                     "General": "49",
@@ -3748,9 +3748,9 @@
                 "location_kn": "ಬಿಳಿಜಾಜಿ",
                 "location_en": "Unknown (ಬಿಳಿಜಾಜಿ)",
                 "SC flats": "645",
-                "GEN flats": "383",
+                "GEN flats": "382",
                 "Min Flats": "52",
-                "Total": "1080",
+                "Total": "1079",
                 "mla_quota": {
                     "SC": "711",
                     "General": "718",
@@ -3863,10 +3863,10 @@
             {
                 "location_kn": "ಮಲ್ಲಸಂದ್ರ",
                 "location_en": "Mallasandra",
-                "SC flats": "30",
+                "SC flats": "29",
                 "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "30",
+                "Total": "29",
                 "mla_quota": {
                     "SC": "90",
                     "General": "120",
@@ -4328,9 +4328,9 @@
                 "location_kn": "ಹುಣ್ಣೀಗೆರೆ",
                 "location_en": "Unknown (ಹುಣ್ಣೀಗೆರೆ)",
                 "SC flats": "11",
-                "GEN flats": "1",
+                "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "12",
+                "Total": "11",
                 "mla_quota": {
                     "SC": "54",
                     "General": "72",
@@ -5260,10 +5260,10 @@
             {
                 "location_kn": "ಪುನಗಮಾರನಹಳ್ಲಿ",
                 "location_en": "Punagamaranahalli",
-                "SC flats": "71",
-                "GEN flats": "1",
+                "SC flats": "70",
+                "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "72",
+                "Total": "70",
                 "mla_quota": {
                     "SC": "0",
                     "General": "1",
