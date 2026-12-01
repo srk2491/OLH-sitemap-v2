@@ -1,3 +1,9 @@
+# v1.16.4 — Reset site when upstream filters change — 2026-12-01
+
+- Changing Home type or Constituency now resets the Site filter to All sites before refreshing the logbook results.
+- Add a short hint explaining how to clear the site filter without toggling unrelated filters.
+- Checks: logbook inline JavaScript syntax passes; verified both filter change handlers clear the site selection before refreshing. No database schema change.
+
 # v1.16.3 — Keep constituency numbering in logbook only — 2026-11-25
 
 - Restore the dashboard and map's original city-wide clockwise site numbering.
