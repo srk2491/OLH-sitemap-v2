@@ -5,10 +5,10 @@
             {
                 "location_kn": "ಆನೇಕಲ್ ಗ್ರಾಮಾಂತರ",
                 "location_en": "Anekal Gramanthara",
-                "SC flats": "345",
-                "GEN flats": "335",
+                "SC flats": "340",
+                "GEN flats": "329",
                 "Min Flats": "64",
-                "Total": "744",
+                "Total": "733",
                 "mla_quota": {
                     "SC": "463",
                     "General": "561",
@@ -359,9 +359,9 @@
                 "Total": "13",
                 "mla_quota": {
                     "SC": "54",
-                    "General": "74",
+                    "General": "75",
                     "Minority": "6",
-                    "Total": "134",
+                    "Total": "135",
                     "source_headers": {
                         "SC": [
                             "ಸ್ಥಳೀಯ ಕ್ಷೇತ್ರವಾರು ಫ್ಲಾಟ್ ಗಳ ಸ್ಥಿತಿ",
@@ -1301,10 +1301,10 @@
                 "Min Flats": "0",
                 "Total": "0",
                 "mla_quota": {
-                    "SC": "3",
+                    "SC": "4",
                     "General": "2",
                     "Minority": "4",
-                    "Total": "9",
+                    "Total": "10",
                     "source_headers": {
                         "SC": [
                             "ಸ್ಥಳೀಯ ಕ್ಷೇತ್ರವಾರು ಫ್ಲಾಟ್ ಗಳ ಸ್ಥಿತಿ",
@@ -2123,15 +2123,15 @@
             {
                 "location_kn": "ಅಗ್ರಹಾರ ಪಾಳ್ಯ",
                 "location_en": "Unknown (ಅಗ್ರಹಾರ ಪಾಳ್ಯ)",
-                "SC flats": "5",
+                "SC flats": "3",
                 "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "5",
+                "Total": "3",
                 "mla_quota": {
                     "SC": "44",
-                    "General": "-87",
+                    "General": "-86",
                     "Minority": "50",
-                    "Total": "7",
+                    "Total": "8",
                     "source_headers": {
                         "SC": [
                             "ಸ್ಥಳೀಯ ಕ್ಷೇತ್ರವಾರು ಫ್ಲಾಟ್ ಗಳ ಸ್ಥಿತಿ",
@@ -2239,10 +2239,10 @@
             {
                 "location_kn": "ಅಗ್ರಹಾರ ಪಾಳ್ಯ 29",
                 "location_en": "Unknown (ಅಗ್ರಹಾರ ಪಾಳ್ಯ 29)",
-                "SC flats": "91",
-                "GEN flats": "3",
+                "SC flats": "88",
+                "GEN flats": "2",
                 "Min Flats": "0",
-                "Total": "94",
+                "Total": "90",
                 "mla_quota": {
                     "SC": "203",
                     "General": "248",
@@ -2360,10 +2360,10 @@
                 "Min Flats": "1",
                 "Total": "2",
                 "mla_quota": {
-                    "SC": "38",
-                    "General": "-45",
+                    "SC": "39",
+                    "General": "-44",
                     "Minority": "15",
-                    "Total": "8",
+                    "Total": "10",
                     "source_headers": {
                         "SC": [
                             "ಸ್ಥಳೀಯ ಕ್ಷೇತ್ರವಾರು ಫ್ಲಾಟ್ ಗಳ ಸ್ಥಿತಿ",
@@ -2587,10 +2587,10 @@
             {
                 "location_kn": "ಕುಕ್ಕನಹಳ್ಳಿ",
                 "location_en": "Kukkanahalli",
-                "SC flats": "12",
-                "GEN flats": "2",
-                "Min Flats": "0",
-                "Total": "14",
+                "SC flats": "7",
+                "GEN flats": "3",
+                "Min Flats": "1",
+                "Total": "11",
                 "mla_quota": {
                     "SC": "62",
                     "General": "-39",
@@ -2703,10 +2703,10 @@
             {
                 "location_kn": "ಕುಕ್ಕನಹಳ್ಳಿ",
                 "location_en": "Kukkanahalli",
-                "SC flats": "34",
+                "SC flats": "20",
                 "GEN flats": "1",
                 "Min Flats": "0",
-                "Total": "35",
+                "Total": "21",
                 "mla_quota": {
                     "SC": "81",
                     "General": "49",
@@ -2819,10 +2819,10 @@
             {
                 "location_kn": "ಕೋಲವೂರಾಯನಹಳ್ಳಿ",
                 "location_en": "Kolavarayanahalli",
-                "SC flats": "4",
+                "SC flats": "3",
                 "GEN flats": "1",
                 "Min Flats": "0",
-                "Total": "5",
+                "Total": "4",
                 "mla_quota": {
                     "SC": "18",
                     "General": "24",
@@ -3283,10 +3283,10 @@
             {
                 "location_kn": "ತೋಟಗೆರೆ",
                 "location_en": "Thotagere",
-                "SC flats": "13",
+                "SC flats": "12",
                 "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "13",
+                "Total": "12",
                 "mla_quota": {
                     "SC": "20",
                     "General": "-12",
@@ -3631,10 +3631,10 @@
             {
                 "location_kn": "ಬೆತ್ತನಗೆರೆ",
                 "location_en": "Bettanagere",
-                "SC flats": "465",
-                "GEN flats": "413",
-                "Min Flats": "90",
-                "Total": "968",
+                "SC flats": "449",
+                "GEN flats": "397",
+                "Min Flats": "89",
+                "Total": "935",
                 "mla_quota": {
                     "SC": "630",
                     "General": "786",
@@ -3748,9 +3748,9 @@
                 "location_kn": "ಬಿಳಿಜಾಜಿ",
                 "location_en": "Unknown (ಬಿಳಿಜಾಜಿ)",
                 "SC flats": "645",
-                "GEN flats": "382",
+                "GEN flats": "384",
                 "Min Flats": "52",
-                "Total": "1079",
+                "Total": "1081",
                 "mla_quota": {
                     "SC": "711",
                     "General": "718",
@@ -3863,10 +3863,10 @@
             {
                 "location_kn": "ಮಲ್ಲಸಂದ್ರ",
                 "location_en": "Mallasandra",
-                "SC flats": "29",
+                "SC flats": "26",
                 "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "29",
+                "Total": "26",
                 "mla_quota": {
                     "SC": "90",
                     "General": "120",
@@ -3979,10 +3979,10 @@
             {
                 "location_kn": "ಮುತ್ತುಗದಹಳ್ಳಿ",
                 "location_en": "Muthugadahalli",
-                "SC flats": "36",
+                "SC flats": "34",
                 "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "36",
+                "Total": "34",
                 "mla_quota": {
                     "SC": "102",
                     "General": "128",
@@ -4913,14 +4913,14 @@
                 "location_kn": "ದೇವಗೆರೆ",
                 "location_en": "Devagere",
                 "SC flats": "0",
-                "GEN flats": "1",
+                "GEN flats": "2",
                 "Min Flats": "0",
-                "Total": "1",
+                "Total": "2",
                 "mla_quota": {
                     "SC": "71",
                     "General": "-6",
-                    "Minority": "-35",
-                    "Total": "30",
+                    "Minority": "-34",
+                    "Total": "31",
                     "source_headers": {
                         "SC": [
                             "ಸ್ಥಳೀಯ ಕ್ಷೇತ್ರವಾರು ಫ್ಲಾಟ್ ಗಳ ಸ್ಥಿತಿ",
@@ -5260,10 +5260,10 @@
             {
                 "location_kn": "ಪುನಗಮಾರನಹಳ್ಲಿ",
                 "location_en": "Punagamaranahalli",
-                "SC flats": "70",
+                "SC flats": "68",
                 "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "70",
+                "Total": "68",
                 "mla_quota": {
                     "SC": "0",
                     "General": "1",
@@ -5376,10 +5376,10 @@
             {
                 "location_kn": "ಮುದ್ದಯನಪಾಳ್ಯ",
                 "location_en": "Muddayyanapalya",
-                "SC flats": "1416",
+                "SC flats": "1415",
                 "GEN flats": "1518",
                 "Min Flats": "308",
-                "Total": "3242",
+                "Total": "3241",
                 "mla_quota": {
                     "SC": "1208",
                     "General": "1506",
