@@ -6,9 +6,9 @@
                 "location_kn": "ಆನೇಕಲ್ ಗ್ರಾಮಾಂತರ",
                 "location_en": "Anekal Gramanthara",
                 "SC flats": "340",
-                "GEN flats": "329",
+                "GEN flats": "328",
                 "Min Flats": "64",
-                "Total": "733",
+                "Total": "732",
                 "mla_quota": {
                     "SC": "463",
                     "General": "561",
@@ -2239,10 +2239,10 @@
             {
                 "location_kn": "ಅಗ್ರಹಾರ ಪಾಳ್ಯ 29",
                 "location_en": "Unknown (ಅಗ್ರಹಾರ ಪಾಳ್ಯ 29)",
-                "SC flats": "88",
+                "SC flats": "87",
                 "GEN flats": "2",
                 "Min Flats": "0",
-                "Total": "90",
+                "Total": "89",
                 "mla_quota": {
                     "SC": "203",
                     "General": "248",
@@ -2703,10 +2703,10 @@
             {
                 "location_kn": "ಕುಕ್ಕನಹಳ್ಳಿ",
                 "location_en": "Kukkanahalli",
-                "SC flats": "20",
+                "SC flats": "19",
                 "GEN flats": "1",
                 "Min Flats": "0",
-                "Total": "21",
+                "Total": "20",
                 "mla_quota": {
                     "SC": "81",
                     "General": "49",
@@ -3283,10 +3283,10 @@
             {
                 "location_kn": "ತೋಟಗೆರೆ",
                 "location_en": "Thotagere",
-                "SC flats": "12",
+                "SC flats": "5",
                 "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "12",
+                "Total": "5",
                 "mla_quota": {
                     "SC": "20",
                     "General": "-12",
@@ -4796,10 +4796,10 @@
             {
                 "location_kn": "ದೇವಗೆರೆ",
                 "location_en": "Devagere",
-                "SC flats": "1",
+                "SC flats": "0",
                 "GEN flats": "0",
                 "Min Flats": "0",
-                "Total": "1",
+                "Total": "0",
                 "mla_quota": {
                     "SC": "7",
                     "General": "-8",
